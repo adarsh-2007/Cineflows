@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#0b0c0e" />
+  <meta name="description" content="CineFlow — a local-first production operating system for filmmakers." />
+  <title>CineFlow 1.0.2 — Sandalwood Edition</title>
+  <link rel="manifest" href="manifest.json" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="splash" class="splash" aria-hidden="true">
+    <div class="splash-grain"></div>
+    <div class="splash-line"></div>
+    <div class="splash-lockup">
+      <div class="reel-mark" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+      <div>
+        <div class="splash-title">CineFlow</div>
+        <div class="splash-kicker">SANDALWOOD EDITION</div>
+      </div>
+    </div>
+    <div class="splash-copy">ಕಥೆಯಿಂದ ಕಟ್‌ವರೆಗೆ · From story to final master</div>
+  </div>
+
+  <div class="app" id="app">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand-row">
+        <button class="brand" data-route="dashboard" aria-label="CineFlow home">
+          <span class="reel-mark mini" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+          <span class="brand-copy"><b>CineFlow</b><small>SANDALWOOD EDITION</small></span>
+        </button>
+        <button class="icon-button subtle desktop-collapse" id="collapseSidebar" title="Collapse sidebar">‹</button>
+      </div>
+
+      <button class="project-chip" id="projectChip">
+        <span class="project-poster tiny"><span>ಕಾ</span></span>
+        <span class="project-chip-copy"><small>ACTIVE PRODUCTION</small><b id="projectChipName">Demo Film — Lantern</b></span>
+        <span class="chev">⌄</span>
+      </button>
+
+      <nav class="nav" id="nav">
+        <div class="nav-group">
+          <button class="nav-item active" data-route="dashboard"><span class="ni">⌂</span><span>Command</span></button>
+          <button class="nav-item" data-route="development"><span class="ni">◇</span><span>Development</span></button>
+        </div>
+        <button class="nav-caption nav-section-toggle" data-section-toggle="create" type="button"><span>CREATE</span><span class="section-chev">⌄</span></button>
+        <div class="nav-group" data-section-group="create">
+          <button class="nav-item" data-route="screenplay"><span class="ni">✎</span><span>Screenplay</span></button>
+          <button class="nav-item" data-route="docs"><span class="ni">▤</span><span>Docs & AV</span></button>
+          <button class="nav-item" data-route="breakdown"><span class="ni">✦</span><span>Breakdown</span></button>
+          <button class="nav-item" data-route="casting"><span class="ni">◉</span><span>Casting</span></button>
+          <button class="nav-item" data-route="locations"><span class="ni">⌖</span><span>Locations</span></button>
+        </div>
+        <button class="nav-caption nav-section-toggle" data-section-toggle="visual" type="button"><span>VISUAL PLAN</span><span class="section-chev">⌄</span></button>
+        <div class="nav-group" data-section-group="visual">
+          <button class="nav-item" data-route="lookbook"><span class="ni">▧</span><span>Lookbook</span></button>
+          <button class="nav-item" data-route="storyboard"><span class="ni">▣</span><span>Storyboard</span></button>
+          <button class="nav-item" data-route="shots"><span class="ni">◫</span><span>Shot List</span></button>
+          <button class="nav-item" data-route="schedule"><span class="ni">▦</span><span>Schedule</span></button>
+          <button class="nav-item" data-route="reports"><span class="ni">⌁</span><span>Sides & Reports</span></button>
+        </div>
+        <button class="nav-caption nav-section-toggle" data-section-toggle="produce" type="button"><span>PRODUCE</span><span class="section-chev">⌄</span></button>
+        <div class="nav-group" data-section-group="produce">
+          <button class="nav-item" data-route="callsheets"><span class="ni">☷</span><span>Call Sheets</span></button>
+          <button class="nav-item" data-route="crew"><span class="ni">◎</span><span>Cast & Crew</span></button>
+          <button class="nav-item" data-route="tasks"><span class="ni">✓</span><span>Tasks</span></button>
+          <button class="nav-item" data-route="calendar"><span class="ni">□</span><span>Calendar</span></button>
+          <button class="nav-item" data-route="budget"><span class="ni">₹</span><span>Budget</span></button>
+          <button class="nav-item" data-route="assets"><span class="ni">▤</span><span>Asset Hub</span></button>
+        </div>
+        <button class="nav-caption nav-section-toggle" data-section-toggle="finish" type="button"><span>FINISH</span><span class="section-chev">⌄</span></button>
+        <div class="nav-group" data-section-group="finish">
+          <button class="nav-item" data-route="review"><span class="ni">◌</span><span>Review Room</span></button>
+          <button class="nav-item" data-route="post"><span class="ni">✂</span><span>Post</span></button>
+          <button class="nav-item" data-route="delivery"><span class="ni">⇧</span><span>Rights & Delivery</span></button>
+        </div>
+        <button class="nav-caption nav-section-toggle" data-section-toggle="studio" type="button"><span>STUDIO</span><span class="section-chev">⌄</span></button>
+        <div class="nav-group" data-section-group="studio">
+          <button class="nav-item" data-route="ai"><span class="ni">✧</span><span>Local AI</span></button>
+          <button class="nav-item" data-route="legacy"><span class="ni">✺</span><span>Sandalwood Legacy</span></button>
+          <button class="nav-item" data-route="settings"><span class="ni">⚙</span><span>Settings</span></button>
+        </div>
+      </nav>
+
+      <div class="sidebar-foot">
+        <div class="storage-state"><span class="pulse-dot"></span><span><b>Local-first</b><small id="saveIndicator">Saved just now</small></span></div>
+        <button class="icon-button" id="quickBackup" title="Export backup">⇩</button>
+      </div>
+    </aside>
+
+    <section class="workspace">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button class="icon-button mobile-menu" id="mobileMenu">☰</button>
+          <div class="breadcrumb"><small id="phaseLabel">PRODUCTION OS</small><h1 id="viewTitle">Command Centre</h1></div>
+        </div>
+        <div class="topbar-center">
+          <button class="global-search" id="openSearch"><span>⌕</span><span class="search-placeholder">Search scenes, people, locations, assets…</span><kbd>⌘ K</kbd></button>
+        </div>
+        <div class="topbar-right">
+          <div class="role-switch" id="roleSwitch">
+            <span class="role-dot"></span><span id="roleName">Director</span><span>⌄</span>
+          </div>
+          <button class="icon-button" id="issueButton" title="Production issues"><span>!</span><em id="issueCount">3</em></button>
+          <button class="primary-button" id="quickCreate">+ Create</button>
+        </div>
+      </header>
+      <main class="content" id="content"></main>
+    </section>
+  </div>
+
+  <div class="modal-host" id="modalHost"></div>
+  <div class="toast-host" id="toastHost"></div>
+  <input id="filePicker" type="file" hidden multiple />
+  <script src="app.js"></script>
+</body>
+</html>

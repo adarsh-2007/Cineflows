@@ -1,0 +1,9 @@
+{
+  "name":"CineFlow — Sandalwood Edition",
+  "short_name":"CineFlow",
+  "start_url":"./",
+  "display":"standalone",
+  "background_color":"#070707",
+  "theme_color":"#070707",
+  "description":"A cinematic production operating system and Panchathma Entertainment showcase — from story to final master."
+}

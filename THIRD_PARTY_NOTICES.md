@@ -1,0 +1,3 @@
+# Third-party notices
+
+This snapshot does not bundle a package-manager dependency or downloaded font. The collage image was removed from the release tree and replaced with original CSS lighting artwork. The heritage line illustration was also removed and replaced by original CSS patterns. Film personalities, product names and external links are references only and are not granted under MIT. Optional local AI software and browser/system fonts are separately licensed and are not redistributed here. Contributors must have permission to distribute any material they add; third-party media is not covered by this license.
